@@ -1,0 +1,1 @@
+This is just a simple caesar cipher. Set a designated position shift total with your counterparty and you can send an encrypted message. Choose encode to encrypt and decode to decrypt the message. This is just a simple project I worked on for practice.
